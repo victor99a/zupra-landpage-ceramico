@@ -1,0 +1,20 @@
+name = "ceramico-zupra-cl"
+type = "static"
+account_id = "" # <-- PONÉ TU ACCOUNT ID DE CLOUDFLARE AQUÍ
+
+[site]
+  bucket = "./dist"
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Redirects para SPA (Single Page Application)
+# Asegura que todas las rutas vayan a index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Headers de seguridad y cache
+# NOTA: Cloudflare Pages maneja _headers automáticamente si está en /public

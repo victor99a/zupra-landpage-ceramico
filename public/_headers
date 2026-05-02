@@ -1,0 +1,29 @@
+# Seguridad y Cache para ceramico.zupra.cl
+
+# Regla para todos los archivos
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Cache optimizado para assets estáticos (imágenes, fuentes)
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Headers específicos para fuentes
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.woff
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+# Imágenes WebP
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+# SVG icons
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,5 @@
+﻿
+> zupra-conversion@0.0.0 build
+> tsc -b && vite build
+
+src/components/WhatsAppButton.tsx(28,60): error TS2304: Cannot find name 'style'.
